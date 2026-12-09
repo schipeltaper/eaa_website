@@ -218,17 +218,29 @@ attribute the running of it to another organisation.
 with final presentations and an event to meet the wider community. Each week is
 about 2 hours of preparation plus a 90-minute in-person discussion.
 
-**How sign-up works:** the Airtable form only records interest. After the
-sign-up deadline we email everyone a separate availability form, and build the
+**How sign-up works:** the Airtable form only records interest. Shortly after
+each cohort's sign-up deadline we email everyone a separate availability form, and build the
 cohorts (day, time, facilitator) from those answers. So the site gives a start
 week and a deadline, not a weekday and time.
 
-**Three places carry the cohort's dates**, and they need updating together each
-semester:
+**Several cohorts can be open at once.** The Airtable form lets people pick which
+cohort they want, so the sign-up buttons are generic ("Sign up for the intro
+program"), not tied to one cohort. Each cohort has its own start week and
+sign-up deadline.
 
-1. `programs.html`: the "The essentials" list (*Starts* / *Sign up by*)
-2. `programs.html`: the "How signing up works" steps
-3. `index.html`: the "What it involves" list on the home page
+**Four places carry the cohort dates**, and they need updating together:
+
+1. `programs.html`: the "The essentials" list (*Cohorts*, one line per cohort
+   with its sign-up deadline)
+2. `programs.html`: the "How signing up works" steps (currently worded
+   generically, so they only need touching if the process changes)
+3. `index.html`: the "What it involves" list on the home page, plus the
+   months named in the paragraph above it
+4. `contact.html`: the "I want to join the Introductory EA Fellowship" FAQ answer
+
+**Once a cohort's sign-up deadline has passed, remove its line** from both
+*Cohorts* lists, and drop its month from the `index.html` paragraph, the
+`contact.html` FAQ and the `programs.html` meta description.
 
 Individual session dates are deliberately not listed anywhere: those go on the
 Luma calendar, which is embedded on the home and events pages.
@@ -385,7 +397,7 @@ while they are outstanding, but they are placeholder text a visitor would notice
 **Worth checking:**
 
 - Day, time and room for the weekly discussion (`events.html`)
-- The start date, weekly time and length of the current cohort (`programs.html`)
+- The start weeks and sign-up deadlines of the open cohorts (`programs.html`)
 - Venue accessibility details (`events.html`)
 - The community health contact — a general inbox is a real barrier for sensitive
   reports, so a named person or dedicated address is better (`community-health.html`)
