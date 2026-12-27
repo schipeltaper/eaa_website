@@ -335,26 +335,20 @@ without signing up for one they cannot join.
 
 ## The WhatsApp invite
 
-`contact.html` has a **Show the invite link** button. Fill in the invite code:
+The invite link is **not on the website**. `contact.html` embeds the community
+sign-up form (a Google Form, until the Airtable member form replaces it), and an
+organiser lets people in from there. To swap the form, change the iframe `src`
+and the "Open it in a new tab" link below it.
 
-1. In WhatsApp, open the group or community → **Invite via link** → **Copy link**.
-2. The link ends in a slash followed by a string of letters and numbers. Copy
-   only that trailing string.
-3. Paste it into `data-code=""` on the `#whatsapp-reveal` button in
-   `contact.html`.
-
-The invite code is filled in. If it ever needs changing — a link reset, a new
-group — `data-code` is the only thing to edit. Left empty, the button politely
-tells people to email instead, so the page is never broken.
+The old invite code was public, in the page and in git history, so **reset the
+link in WhatsApp** once the form is live.
 
 ### Keeping bots out
 
 Two separate things, and only the second one really matters:
 
-**1. The link is not in the page source.** Bots crawl public pages for WhatsApp
-invite URLs and feed them into spam lists. Only the invite code sits in the HTML;
-`nav.js` adds the rest on click, so there is no complete URL to harvest. This
-stops casual scraping. It is not access control — anyone can read the code.
+**1. The link is not on the site.** Never put it, or the code at the end of it,
+in a page or in this repository: bots crawl for both.
 
 **2. Require admin approval — this is the one that works.** In WhatsApp: group
 **Settings → Group permissions → Approve new participants** (for a Community, the
@@ -366,13 +360,9 @@ Also worth doing:
 - **Set "Only admins can send messages" on the announcements group** if you use a
   Community. Chat happens in the sub-groups; announcements stay clean.
 - **Reset the invite link** if it leaks or you start seeing junk requests:
-  **Invite via link → Reset link**. Every old link dies instantly, so update
-  `data-code` here at the same time.
+  **Invite via link → Reset link**. Every old link dies instantly.
 - **Make more than one person an admin**, so approvals do not stall when someone
   is on holiday.
-
-If you would rather not publish a link at all, delete the button and point people
-at the email address — the page already mentions it as the fallback.
 
 ## Before this goes fully public — things to fill in
 
@@ -424,4 +414,4 @@ while they are outstanding, but they are placeholder text a visitor would notice
   name="description">`, the `<h1>` and the body. Then add it to the nav and the
   footer everywhere.
 - The site works with JavaScript disabled; `nav.js` only improves the menu. The
-  one exception is the WhatsApp button, which falls back to the email address.
+  WhatsApp sign-up form is an embed with a plain link below it.
