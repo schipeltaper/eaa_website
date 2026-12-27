@@ -126,36 +126,24 @@
           week, mostly about what is coming up.
         </p>
 
-        <!-- ===================================================================
-             WHATSAPP INVITE — one thing to fill in.
-
-             No complete group URL appears anywhere in this page's source, on
-             purpose. Bots crawl public pages for WhatsApp invite URLs and dump
-             them into spam lists, which is the usual way junk accounts find a
-             group. Only the invite code lives here; nav.js adds the rest when a
-             real person clicks the button.
-
-             To set it up: in WhatsApp open the group or community → Invite via
-             link → Copy link. The link ends in a slash followed by a string of
-             letters and numbers. Paste ONLY that trailing string into data-code
-             below — no slashes, no https, nothing else.
-
-             This stops casual scraping. It is not real access control: see
-             README.md for the setting that actually keeps bots out (requiring
-             admin approval for new members).
-             =================================================================== -->
         <p>
-          <button class="button" type="button" id="whatsapp-reveal" data-code="BbfKnRGSIMj9QR7wpfyxez">
-            Show the invite link
-          </button>
+          Fill in this one-minute form and choose the groups you'd like. It keeps
+          spam bots out of the community.
         </p>
-        <p class="reveal-target" id="whatsapp-link" hidden></p>
+
+        <!-- Google Form, until the Airtable member form replaces it. The WhatsApp
+             invite link is deliberately not on the site: bots harvest it. -->
+        <div class="embed">
+          <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSd5EktXM9wmjOAv8ZZlM6oW1Z9id900cyTeJQWGZ4ZjsiJszw/viewform?embedded=true"
+            title="Sign-up form for the EA Amsterdam community"
+            loading="lazy"></iframe>
+        </div>
         <p class="reveal-note">
-          New members are approved by an organiser, so it may be a few hours before
-          you're let in. If the button doesn't work, or you'd rather not use
-          WhatsApp at all, email
-          <a href="mailto:info@eaamsterdam.com">info@eaamsterdam.com</a> and we'll
-          sort it out.
+          Form not showing? <a href="https://forms.gle/9f9M9U4D4GAcYHuTA" rel="noopener" target="_blank">Open it in a new tab</a>.
+          An organiser checks each sign-up, so it may take a little while before
+          you're in. Rather not use WhatsApp? Email
+          <a href="mailto:info@eaamsterdam.com">info@eaamsterdam.com</a>.
         </p>
 
         <div class="callout">
